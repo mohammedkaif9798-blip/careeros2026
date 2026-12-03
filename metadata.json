@@ -1,0 +1,6 @@
+{
+  "name": "Career OS",
+  "description": "Executive Career Operating System for managing job applications, analyzing skill gaps, generating tailored resumes and cover letters with Gemini, tracking networking outreach, and practicing STAR interviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
